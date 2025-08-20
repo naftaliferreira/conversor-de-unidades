@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Unidades</title>
+    <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Conversor de Unidades</h1>
+
+        <div class="converter-box">
+            <div class="input-group">
+                <label for="input-value">Valor:</label>
+                <input type="number" id="input-value" placeholder="Digite um valor">
+            </div>
+
+            <div class="units-group">
+                <div class="unit-select">
+                    <label for="unit-from">De:</label>
+                    <select id="unit-from">
+                        <option value="meters">Metros</option>
+                        <option value="kilometers">Quilômetros</option>
+                        <option value="inches">Polegadas</option>  <option value="centimeters">Centímetros</option> <option value="celsius">Celsius</option>
+                        <option value="celsius">Celsius</option>
+                        <option value="fahrenheit">Fahrenheit</option>
+                    </select>
+                </div>
+
+                <span class="swap-icon">↔</span>
+
+                <div class="unit-select">
+                    <label for="unit-to">Para:</label>
+                    <select id="unit-to">
+                        <option value="kilometers">Quilômetros</option>
+                        <option value="meters">Metros</option>
+                        <option value="centimeters">Centímetros</option> <option value="inches">Polegadas</option>  <option value="fahrenheit">Fahrenheit</option>
+                        <option value="fahrenheit">Fahrenheit</option>
+                        <option value="celsius">Celsius</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="convert-button">Converter</button>
+
+            <div class="result-box">
+                <p>Resultado:</p>
+                <span id="result-value"></span>
+            </div>
+        </div>
+    </main>
+
+    <script src="./src/script/script.js"></script>
+</body>
+</html>
